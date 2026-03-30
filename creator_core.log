@@ -1,0 +1,419 @@
+2026-03-17 13:13:01,086 | INFO | request received | module=education | intent=explain_concept
+2026-03-17 13:13:01,089 | INFO | blueprint generated | instruction_id=77f333d6-6a29-4739-84f0-23335c3198d9 | type=content_blueprint | target=education
+2026-03-17 13:13:01,089 | INFO | request received | module=education | intent=explain_concept
+2026-03-17 13:13:01,090 | INFO | blueprint generated | instruction_id=d2aef4b1-5dba-4956-bb97-d8857efc4a62 | type=content_blueprint | target=education
+2026-03-17 13:13:01,162 | INFO | request received | module=education | intent=explain_concept
+2026-03-17 13:13:01,165 | INFO | blueprint generated | instruction_id=6ac224c1-1d29-4921-ba77-277efb263456 | type=content_blueprint | target=education
+2026-03-17 13:13:01,177 | INFO | request received | module=finance | intent=trade_execution
+2026-03-17 13:13:01,178 | ERROR | error while generating blueprint
+Traceback (most recent call last):
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\service.py", line 68, in generate_blueprint
+    blueprint = self.generator.generate(instruction)
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\generator.py", line 42, in generate
+    product_payload = adapter.transform(instruction, generic_payload)
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\adapters\finance_adapter.py", line 20, in transform
+    raise ValueError("Creator Core does not generate trading execution instructions.")
+ValueError: Creator Core does not generate trading execution instructions.
+2026-03-17 13:13:01,190 | INFO | request received | module=unknown_domain | intent=summarize
+2026-03-17 13:13:01,192 | INFO | blueprint generated | instruction_id=c1771fe1-199e-4cad-bd82-bb5f03c55a5f | type=content_blueprint | target=creator
+2026-03-17 13:41:57,023 | INFO | request received | module=education | intent=explain_concept
+2026-03-17 13:41:57,028 | INFO | blueprint generated | instruction_id=191c944f-fe7b-4186-91ca-febe338767a9 | type=content_blueprint | target=education
+2026-03-17 14:09:39,536 | INFO | request received | module=education | intent=explain_concept
+2026-03-17 14:09:39,538 | INFO | blueprint generated | instruction_id=46b509f6-51bc-44b0-8756-7c6a9a29fca9 | type=content_blueprint | target=education
+2026-03-17 14:09:39,538 | INFO | request received | module=education | intent=explain_concept
+2026-03-17 14:09:39,539 | INFO | blueprint generated | instruction_id=64b76b19-109e-4dc0-81ca-0e32418642ea | type=content_blueprint | target=education
+2026-03-17 14:09:39,580 | INFO | request received | module=education | intent=explain_concept
+2026-03-17 14:09:39,582 | INFO | blueprint generated | instruction_id=6e3c1a31-f7bb-4aab-ae7e-e563416af9c0 | type=content_blueprint | target=education
+2026-03-17 14:09:39,595 | INFO | request received | module=finance | intent=trade_execution
+2026-03-17 14:09:39,596 | ERROR | error while generating blueprint
+Traceback (most recent call last):
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\service.py", line 85, in generate_blueprint
+    envelope = self.build_envelope(
+        instruction=instruction,
+        instruction_id=instruction_id,
+        timestamp=timestamp,
+    )
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\service.py", line 45, in build_envelope
+    blueprint = self.generator.generate(instruction)
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\generator.py", line 42, in generate
+    product_payload = adapter.transform(instruction, generic_payload)
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\adapters\finance_adapter.py", line 20, in transform
+    raise ValueError("Creator Core does not generate trading execution instructions.")
+ValueError: Creator Core does not generate trading execution instructions.
+2026-03-17 14:09:39,610 | INFO | request received | module=unknown_domain | intent=summarize
+2026-03-17 14:09:39,612 | INFO | blueprint generated | instruction_id=8613eda0-688b-478a-b55a-635a965a01b4 | type=content_blueprint | target=creator
+2026-03-17 14:22:14,163 | INFO | request received | module=education | intent=explain_concept
+2026-03-17 14:22:14,166 | INFO | blueprint generated | instruction_id=6041267c-1a57-4687-b94e-675ebf1d52dc | type=content_blueprint | target=education
+2026-03-17 14:27:35,749 | INFO | request received | module=education | intent=explain_concept
+2026-03-17 14:27:35,751 | INFO | blueprint generated | instruction_id=122458e7-db7c-43ad-82e9-0ff3f2c92fe4 | type=content_blueprint | target=education
+2026-03-17 14:35:42,871 | INFO | request received | module=education | intent=explain_concept
+2026-03-17 14:35:42,873 | INFO | blueprint generated | instruction_id=457fd22f-c880-4217-a17b-9d0690ce569e | type=content_blueprint | target=education
+2026-03-17 15:07:27,575 | INFO | request received | module=education | intent=explain_concept
+2026-03-17 15:07:27,578 | INFO | blueprint generated | instruction_id=bf3ac8b1-8c76-4e0e-bf21-c6abea1605ee | type=content_blueprint | target=education
+2026-03-17 15:10:03,725 | INFO | request received | module=education | intent=explain_concept
+2026-03-17 15:10:03,727 | INFO | blueprint generated | instruction_id=6542bba0-3de8-4a76-be93-149f2abbd340 | type=content_blueprint | target=education
+2026-03-17 15:10:03,727 | INFO | request received | module=education | intent=explain_concept
+2026-03-17 15:10:03,728 | INFO | blueprint generated | instruction_id=228c8f95-aa23-4980-9946-cea715a453ab | type=content_blueprint | target=education
+2026-03-17 15:10:03,773 | INFO | request received | module=education | intent=explain_concept
+2026-03-17 15:10:03,775 | INFO | blueprint generated | instruction_id=5742a1fa-dab2-4a9b-ba69-ddb99562c5bc | type=content_blueprint | target=education
+2026-03-17 15:10:03,788 | INFO | request received | module=finance | intent=trade_execution
+2026-03-17 15:10:03,789 | ERROR | error while generating blueprint
+Traceback (most recent call last):
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\service.py", line 85, in generate_blueprint
+    envelope = self.build_envelope(
+        instruction=instruction,
+        instruction_id=instruction_id,
+        timestamp=timestamp,
+    )
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\service.py", line 45, in build_envelope
+    blueprint = self.generator.generate(instruction)
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\generator.py", line 42, in generate
+    product_payload = adapter.transform(instruction, generic_payload)
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\adapters\finance_adapter.py", line 20, in transform
+    raise ValueError("Creator Core does not generate trading execution instructions.")
+ValueError: Creator Core does not generate trading execution instructions.
+2026-03-17 15:10:03,803 | INFO | request received | module=unknown_domain | intent=summarize
+2026-03-17 15:10:03,806 | INFO | blueprint generated | instruction_id=14ccd22e-1080-4a48-86f5-3f187a03b460 | type=content_blueprint | target=creator
+2026-03-17 15:12:50,129 | INFO | request received | module=education | intent=explain_concept
+2026-03-17 15:12:50,131 | INFO | blueprint generated | instruction_id=311c05d3-bfae-4473-8203-882184dd299b | type=content_blueprint | target=education
+2026-03-17 15:12:50,131 | INFO | request received | module=education | intent=explain_concept
+2026-03-17 15:12:50,134 | INFO | blueprint generated | instruction_id=a1fb3a36-bede-465b-9d9b-18621ff61a4a | type=content_blueprint | target=education
+2026-03-17 15:12:50,173 | INFO | request received | module=education | intent=explain_concept
+2026-03-17 15:12:50,176 | INFO | blueprint generated | instruction_id=e25fa0f6-1bed-4c37-9eb6-e541517d5e09 | type=content_blueprint | target=education
+2026-03-17 15:12:50,190 | INFO | request received | module=finance | intent=trade_execution
+2026-03-17 15:12:50,191 | ERROR | error while generating blueprint
+Traceback (most recent call last):
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\service.py", line 85, in generate_blueprint
+    envelope = self.build_envelope(
+        instruction=instruction,
+        instruction_id=instruction_id,
+        timestamp=timestamp,
+    )
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\service.py", line 45, in build_envelope
+    blueprint = self.generator.generate(instruction)
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\generator.py", line 42, in generate
+    product_payload = adapter.transform(instruction, generic_payload)
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\adapters\finance_adapter.py", line 20, in transform
+    raise ValueError("Creator Core does not generate trading execution instructions.")
+ValueError: Creator Core does not generate trading execution instructions.
+2026-03-17 15:12:50,205 | INFO | request received | module=unknown_domain | intent=summarize
+2026-03-17 15:12:50,207 | INFO | blueprint generated | instruction_id=a35db6d8-d6fe-4f55-8e7c-d397b6f531bd | type=content_blueprint | target=creator
+2026-03-17 15:31:11,406 | INFO | request received | module=education | intent=explain_concept
+2026-03-17 15:31:11,409 | INFO | blueprint generated | instruction_id=38cf40b1-0171-4a05-8624-5d6ed36e437e | type=content_blueprint | target=education
+2026-03-17 16:17:42,321 | INFO | request received | module=education | intent=explain_concept
+2026-03-17 16:17:42,323 | INFO | blueprint generated | instruction_id=47f5a6ce-9bf5-4c09-a479-8ac51df152df | type=content_blueprint | target=education
+2026-03-17 16:21:48,786 | INFO | request received | module=education | intent=explanation
+2026-03-17 16:21:48,788 | INFO | blueprint generated | instruction_id=ba1e395d-8d2d-4cbb-99c9-e4ff4d27ad41 | type=content_blueprint | target=education
+2026-03-17 16:27:37,417 | INFO | request received | module=education | intent=explain_concept
+2026-03-17 16:27:37,419 | INFO | blueprint generated | instruction_id=a877f878-2c69-476e-b9ec-7c7fda9d8f28 | type=content_blueprint | target=education
+2026-03-17 16:32:23,722 | INFO | request received | module=education | intent=explain_concept
+2026-03-17 16:32:23,724 | INFO | blueprint generated | instruction_id=d8228ca9-7495-42f2-96b8-8f702e7a5964 | type=content_blueprint | target=education
+2026-03-18 14:30:12,021 | INFO | request received | module=education | intent=explain_concept
+2026-03-18 14:30:12,025 | INFO | blueprint generated | instruction_id=19a0ab3e-4db5-4a2b-b405-d3abc0c3c4bf | type=content_blueprint | target=education
+2026-03-18 14:33:05,562 | INFO | request received | module=education | intent=explain_concept
+2026-03-18 14:33:05,564 | INFO | blueprint generated | instruction_id=9fef78d6-1186-4427-a84b-537c393dc2cf | type=content_blueprint | target=education
+2026-03-18 14:33:05,564 | INFO | request received | module=education | intent=explain_concept
+2026-03-18 14:33:05,566 | INFO | blueprint generated | instruction_id=534512e8-f63d-4125-a746-7b094b0c4f2f | type=content_blueprint | target=education
+2026-03-18 14:33:05,605 | INFO | request received | module=education | intent=explain_concept
+2026-03-18 14:33:05,607 | INFO | blueprint generated | instruction_id=4df3604b-51ab-4869-a7a2-7963f2304f7e | type=content_blueprint | target=education
+2026-03-18 14:33:05,703 | INFO | request received | module=finance | intent=trade_execution
+2026-03-18 14:33:05,704 | ERROR | error while generating blueprint
+Traceback (most recent call last):
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\service.py", line 86, in generate_blueprint
+    envelope = self.build_envelope(
+        instruction=instruction,
+        instruction_id=instruction_id,
+        timestamp=timestamp,
+    )
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\service.py", line 46, in build_envelope
+    blueprint = self.generator.generate(instruction)
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\generator.py", line 42, in generate
+    product_payload = adapter.transform(instruction, generic_payload)
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\adapters\finance_adapter.py", line 20, in transform
+    raise ValueError("Creator Core does not generate trading execution instructions.")
+ValueError: Creator Core does not generate trading execution instructions.
+2026-03-18 14:33:05,717 | INFO | request received | module=unknown_domain | intent=summarize
+2026-03-18 14:33:05,719 | INFO | blueprint generated | instruction_id=390d41e2-44e8-45bd-9c7a-5da83159e78c | type=content_blueprint | target=creator
+2026-03-18 14:33:35,635 | INFO | request received | module=education | intent=explain_concept
+2026-03-18 14:33:35,638 | INFO | blueprint generated | instruction_id=2678e9bb-24a1-450d-8296-aecfa4755532 | type=content_blueprint | target=education
+2026-03-18 14:33:35,638 | INFO | request received | module=education | intent=explain_concept
+2026-03-18 14:33:35,639 | INFO | blueprint generated | instruction_id=32312e93-2b21-4ae0-bb83-ccdac59d9b9a | type=content_blueprint | target=education
+2026-03-18 14:33:35,681 | INFO | request received | module=education | intent=explain_concept
+2026-03-18 14:33:35,683 | INFO | blueprint generated | instruction_id=640e4b25-c4fa-4f75-b394-af83437871ef | type=content_blueprint | target=education
+2026-03-18 14:33:35,695 | INFO | request received | module=finance | intent=trade_execution
+2026-03-18 14:33:35,696 | ERROR | error while generating blueprint
+Traceback (most recent call last):
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\service.py", line 86, in generate_blueprint
+    envelope = self.build_envelope(
+        instruction=instruction,
+        instruction_id=instruction_id,
+        timestamp=timestamp,
+    )
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\service.py", line 46, in build_envelope
+    blueprint = self.generator.generate(instruction)
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\generator.py", line 42, in generate
+    product_payload = adapter.transform(instruction, generic_payload)
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\adapters\finance_adapter.py", line 20, in transform
+    raise ValueError("Creator Core does not generate trading execution instructions.")
+ValueError: Creator Core does not generate trading execution instructions.
+2026-03-18 14:33:35,708 | INFO | request received | module=unknown_domain | intent=summarize
+2026-03-18 14:33:35,710 | INFO | blueprint generated | instruction_id=aff6747f-a8b7-43b2-9253-b06424dc49f5 | type=content_blueprint | target=creator
+2026-03-23 18:37:34,211 | INFO | request received | module=education | intent=explain_concept
+2026-03-23 18:37:34,219 | INFO | blueprint generated | instruction_id=aad3e0de-da49-4ca0-9fd3-5306ba6e91fc | type=content_blueprint | target=education
+2026-03-23 19:08:28,295 | INFO | request received | module=education | intent=explain_concept
+2026-03-23 19:08:28,298 | INFO | blueprint generated | instruction_id=21bbfe9a-86b1-4be2-83df-0362dde43728 | type=content_blueprint | target=education
+2026-03-24 12:55:00,975 | INFO | request received | module=education | intent=explain_concept
+2026-03-24 12:55:00,977 | INFO | blueprint generated | instruction_id=f9535f13-6137-4a5d-b631-7b1b7216a71f | type=content_blueprint | target=education
+2026-03-24 12:55:00,977 | INFO | request received | module=education | intent=explain_concept
+2026-03-24 12:55:00,978 | INFO | blueprint generated | instruction_id=e972a28e-9c46-48bc-9424-e044d4288cf9 | type=content_blueprint | target=education
+2026-03-24 12:55:01,042 | INFO | request received | module=education | intent=explain_concept
+2026-03-24 12:55:01,044 | INFO | blueprint generated | instruction_id=c3ea4c02-8752-4371-b0b3-3cae79079def | type=content_blueprint | target=education
+2026-03-24 12:55:01,044 | INFO | SENDING TO BHIV CORE: {'task_id': 'c3ea4c02-8752-4371-b0b3-3cae79079def', 'input': "Explain Newton's laws of motion with real-life examples for a high school student.", 'agent': 'education', 'tags': ['explain_concept'], 'source_texts': [{'blueprint_type': 'content_blueprint', 'product_target': 'education', 'content_type': 'step_by_step_guide', 'title': 'Physics Newtons Laws', 'outline': ['define_first_law', 'define_second_law', 'define_third_law', 'provide_real_life_examples']}]}
+2026-03-24 12:55:03,107 | ERROR | BHIV Core call failed | instruction_id=c3ea4c02-8752-4371-b0b3-3cae79079def
+Traceback (most recent call last):
+  File "C:\Python313\Lib\urllib\request.py", line 1319, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+              encode_chunked=req.has_header('Transfer-encoding'))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\http\client.py", line 1338, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\http\client.py", line 1384, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\http\client.py", line 1333, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\http\client.py", line 1093, in _send_output
+    self.send(msg)
+    ~~~~~~~~~^^^^^
+  File "C:\Python313\Lib\http\client.py", line 1037, in send
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "C:\Python313\Lib\http\client.py", line 1003, in connect
+    self.sock = self._create_connection(
+                ~~~~~~~~~~~~~~~~~~~~~~~^
+        (self.host,self.port), self.timeout, self.source_address)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\socket.py", line 864, in create_connection
+    raise exceptions[0]
+  File "C:\Python313\Lib\socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+ConnectionRefusedError: [WinError 10061] No connection could be made because the target machine actively refused it
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\api.py", line 35, in generate_blueprint
+    core_response = client.send_to_execute_task(envelope_json, request.prompt)
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\bhiv_client.py", line 40, in send_to_execute_task
+    with request.urlopen(http_request) as response:
+         ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\urllib\request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\urllib\request.py", line 489, in open
+    response = self._open(req, data)
+  File "C:\Python313\Lib\urllib\request.py", line 506, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "C:\Python313\Lib\urllib\request.py", line 466, in _call_chain
+    result = func(*args)
+  File "C:\Python313\Lib\urllib\request.py", line 1348, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\urllib\request.py", line 1322, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+2026-03-24 12:55:03,184 | INFO | request received | module=finance | intent=trade_execution
+2026-03-24 12:55:03,185 | ERROR | error while generating blueprint
+Traceback (most recent call last):
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\service.py", line 86, in generate_blueprint
+    envelope = self.build_envelope(
+        instruction=instruction,
+        instruction_id=instruction_id,
+        timestamp=timestamp,
+    )
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\service.py", line 46, in build_envelope
+    blueprint = self.generator.generate(instruction)
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\generator.py", line 42, in generate
+    product_payload = adapter.transform(instruction, generic_payload)
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\adapters\finance_adapter.py", line 20, in transform
+    raise ValueError("Creator Core does not generate trading execution instructions.")
+ValueError: Creator Core does not generate trading execution instructions.
+2026-03-24 12:55:03,229 | INFO | request received | module=unknown_domain | intent=summarize
+2026-03-24 12:55:03,232 | INFO | blueprint generated | instruction_id=9e628ea5-f845-449b-aebe-79643ea70d2e | type=content_blueprint | target=creator
+2026-03-26 17:42:04,338 | INFO | request received | module=m | intent=i
+2026-03-26 17:42:04,367 | INFO | blueprint generated | instruction_id=d48025cd-17df-4828-9617-933d6b1ba9d6 | type=content_blueprint | target=creator
+2026-03-26 17:42:04,367 | INFO | SENDING TO BHIV CORE: {'task_id': 'd48025cd-17df-4828-9617-933d6b1ba9d6', 'input': 'x', 'agent': 'creator', 'tags': ['i'], 'source_texts': [{'blueprint_type': 'content_blueprint', 'product_target': 'creator', 'content_type': 'md', 'title': 'T', 'outline': ['a']}]}
+2026-03-26 17:42:04,621 | ERROR | BHIV Core call failed | instruction_id=d48025cd-17df-4828-9617-933d6b1ba9d6
+Traceback (most recent call last):
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\api.py", line 35, in generate_blueprint
+    core_response = client.send_to_execute_task(envelope_json, request.prompt)
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\bhiv_client.py", line 40, in send_to_execute_task
+    with request.urlopen(http_request) as response:
+         ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\urllib\request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\urllib\request.py", line 495, in open
+    response = meth(req, response)
+  File "C:\Python313\Lib\urllib\request.py", line 604, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "C:\Python313\Lib\urllib\request.py", line 533, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Python313\Lib\urllib\request.py", line 466, in _call_chain
+    result = func(*args)
+  File "C:\Python313\Lib\urllib\request.py", line 613, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 500: Internal Server Error
+2026-03-27 11:39:28,468 | INFO | request received | module=creator | intent=explain
+2026-03-27 11:39:28,477 | INFO | blueprint generated | instruction_id=543f9e98-6d6d-4626-b786-d9a8df488585 | type=content_blueprint | target=creator
+2026-03-27 11:39:28,477 | INFO | SENDING TO BHIV CORE: {'task_id': '543f9e98-6d6d-4626-b786-d9a8df488585', 'input': 'what is software', 'agent': 'creator', 'tags': ['explain'], 'source_texts': [{'blueprint_type': 'content_blueprint', 'product_target': 'creator', 'content_type': 'article', 'title': 'Software', 'outline': ['overview', 'examples']}]}
+2026-03-27 11:39:28,508 | ERROR | BHIV Core call failed | instruction_id=543f9e98-6d6d-4626-b786-d9a8df488585
+Traceback (most recent call last):
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\api.py", line 35, in generate_blueprint
+    core_response = client.send_to_execute_task(envelope_json, request.prompt)
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\bhiv_client.py", line 40, in send_to_execute_task
+    with request.urlopen(http_request) as response:
+         ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\urllib\request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\urllib\request.py", line 495, in open
+    response = meth(req, response)
+  File "C:\Python313\Lib\urllib\request.py", line 604, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "C:\Python313\Lib\urllib\request.py", line 533, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Python313\Lib\urllib\request.py", line 466, in _call_chain
+    result = func(*args)
+  File "C:\Python313\Lib\urllib\request.py", line 613, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 404: Not Found
+2026-03-27 11:39:48,203 | INFO | request received | module=education | intent=define_concept
+2026-03-27 11:39:48,205 | INFO | blueprint generated | instruction_id=892b3c8d-9bec-48fe-a913-180c32663e60 | type=content_blueprint | target=education
+2026-03-27 11:39:48,205 | INFO | SENDING TO BHIV CORE: {'task_id': '892b3c8d-9bec-48fe-a913-180c32663e60', 'input': 'what is software', 'agent': 'education', 'tags': ['define_concept'], 'source_texts': [{'blueprint_type': 'content_blueprint', 'product_target': 'education', 'content_type': 'step_by_step_guide', 'title': 'Software Definition', 'outline': ['concept_identification', 'definition_retrieval', 'explanation_generation']}]}
+2026-03-27 11:39:48,207 | ERROR | BHIV Core call failed | instruction_id=892b3c8d-9bec-48fe-a913-180c32663e60
+Traceback (most recent call last):
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\api.py", line 35, in generate_blueprint
+    core_response = client.send_to_execute_task(envelope_json, request.prompt)
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\bhiv_client.py", line 40, in send_to_execute_task
+    with request.urlopen(http_request) as response:
+         ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\urllib\request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\urllib\request.py", line 495, in open
+    response = meth(req, response)
+  File "C:\Python313\Lib\urllib\request.py", line 604, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "C:\Python313\Lib\urllib\request.py", line 533, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Python313\Lib\urllib\request.py", line 466, in _call_chain
+    result = func(*args)
+  File "C:\Python313\Lib\urllib\request.py", line 613, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 404: Not Found
+2026-03-27 11:41:52,529 | INFO | request received | module=education | intent=define_concept
+2026-03-27 11:41:52,531 | INFO | blueprint generated | instruction_id=3b1a250b-8ab1-415e-aaaf-aeb94f61cb46 | type=content_blueprint | target=education
+2026-03-27 11:41:52,531 | INFO | SENDING TO BHIV CORE: {'task_id': '3b1a250b-8ab1-415e-aaaf-aeb94f61cb46', 'input': 'what is software', 'agent': 'education', 'tags': ['define_concept'], 'source_texts': [{'blueprint_type': 'content_blueprint', 'product_target': 'education', 'content_type': 'step_by_step_guide', 'title': 'Software Definition', 'outline': ['concept_explanation', 'types_identification', 'examples_provision']}]}
+2026-03-27 11:41:52,533 | ERROR | BHIV Core call failed | instruction_id=3b1a250b-8ab1-415e-aaaf-aeb94f61cb46
+Traceback (most recent call last):
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\api.py", line 35, in generate_blueprint
+    core_response = client.send_to_execute_task(envelope_json, request.prompt)
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\bhiv_client.py", line 40, in send_to_execute_task
+    with request.urlopen(http_request) as response:
+         ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\urllib\request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\urllib\request.py", line 495, in open
+    response = meth(req, response)
+  File "C:\Python313\Lib\urllib\request.py", line 604, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "C:\Python313\Lib\urllib\request.py", line 533, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Python313\Lib\urllib\request.py", line 466, in _call_chain
+    result = func(*args)
+  File "C:\Python313\Lib\urllib\request.py", line 613, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 404: Not Found
+2026-03-28 12:28:56,649 | INFO | request received | module=education | intent=explain_concept
+2026-03-28 12:28:56,654 | INFO | blueprint generated | instruction_id=69713309-feb8-4857-9b56-d292c72bee39 | type=content_blueprint | target=education
+2026-03-28 12:28:56,654 | INFO | request received | module=education | intent=explain_concept
+2026-03-28 12:28:56,655 | INFO | blueprint generated | instruction_id=d9ad3a9a-a9db-42c4-a084-c7235b308e6e | type=content_blueprint | target=education
+2026-03-28 12:28:56,709 | INFO | request received | module=education | intent=explain_concept
+2026-03-28 12:28:56,711 | INFO | blueprint generated | instruction_id=f154b4a7-effc-4d6d-831f-945ab5aa2c39 | type=content_blueprint | target=education
+2026-03-28 12:28:56,711 | INFO | BHIV forwarding disabled | instruction_id=f154b4a7-effc-4d6d-831f-945ab5aa2c39 | set ENABLE_BHIV_FORWARD=true to enable
+2026-03-28 12:28:56,726 | INFO | request received | module=finance | intent=trade_execution
+2026-03-28 12:28:56,727 | ERROR | error while generating blueprint
+Traceback (most recent call last):
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\service.py", line 86, in generate_blueprint
+    envelope = self.build_envelope(
+        instruction=instruction,
+        instruction_id=instruction_id,
+        timestamp=timestamp,
+    )
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\service.py", line 46, in build_envelope
+    blueprint = self.generator.generate(instruction)
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\generator.py", line 42, in generate
+    product_payload = adapter.transform(instruction, generic_payload)
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\adapters\finance_adapter.py", line 20, in transform
+    raise ValueError("Creator Core does not generate trading execution instructions.")
+ValueError: Creator Core does not generate trading execution instructions.
+2026-03-28 12:28:56,739 | INFO | request received | module=unknown_domain | intent=summarize
+2026-03-28 12:28:56,741 | INFO | blueprint generated | instruction_id=2c79cda5-7ab0-47b4-804b-b70fa8a492de | type=content_blueprint | target=creator
+2026-03-28 12:46:43,277 | INFO | request received | module=education | intent=define_concept
+2026-03-28 12:46:43,287 | INFO | blueprint generated | instruction_id=2401a5d7-0bee-4417-80b5-74d0edfdc6c4 | type=content_blueprint | target=education
+2026-03-28 12:46:43,287 | INFO | BHIV forwarding disabled | instruction_id=2401a5d7-0bee-4417-80b5-74d0edfdc6c4 | set ENABLE_BHIV_FORWARD=true to enable
+2026-03-28 16:40:03,044 | INFO | request received | module=creator | intent=define_prompt
+2026-03-28 16:40:03,051 | INFO | blueprint generated | instruction_id=f032b4e9-5f03-4837-9a8a-6c56b76b312e | type=content_blueprint | target=creator
+2026-03-28 16:40:03,052 | INFO | BHIV forwarding disabled | instruction_id=f032b4e9-5f03-4837-9a8a-6c56b76b312e | set ENABLE_BHIV_FORWARD=true to enable
+2026-03-28 16:44:52,048 | INFO | request received | module=education | intent=explain_concept
+2026-03-28 16:44:52,050 | INFO | blueprint generated | instruction_id=28a359e6-d1f4-45f3-a375-00e9d090ba54 | type=content_blueprint | target=education
+2026-03-28 16:44:52,050 | INFO | request received | module=education | intent=explain_concept
+2026-03-28 16:44:52,052 | INFO | blueprint generated | instruction_id=16353284-7f38-4b34-8df0-64614c02ce75 | type=content_blueprint | target=education
+2026-03-28 16:44:52,087 | INFO | request received | module=education | intent=explain_concept
+2026-03-28 16:44:52,088 | INFO | blueprint generated | instruction_id=186833d9-938d-472d-b3ad-d655527ebe8d | type=content_blueprint | target=education
+2026-03-28 16:44:52,089 | INFO | BHIV forwarding disabled | instruction_id=186833d9-938d-472d-b3ad-d655527ebe8d | set ENABLE_BHIV_FORWARD=true to enable
+2026-03-28 16:44:52,101 | INFO | request received | module=finance | intent=trade_execution
+2026-03-28 16:44:52,102 | ERROR | error while generating blueprint
+Traceback (most recent call last):
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\service.py", line 86, in generate_blueprint
+    envelope = self.build_envelope(
+        instruction=instruction,
+        instruction_id=instruction_id,
+        timestamp=timestamp,
+    )
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\service.py", line 46, in build_envelope
+    blueprint = self.generator.generate(instruction)
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\generator.py", line 42, in generate
+    product_payload = adapter.transform(instruction, generic_payload)
+  File "C:\Users\pc44\Documents\creator-core\Core-Integrator-Sprint-1.1\creator_core_engine\adapters\finance_adapter.py", line 20, in transform
+    raise ValueError("Creator Core does not generate trading execution instructions.")
+ValueError: Creator Core does not generate trading execution instructions.
+2026-03-28 16:44:52,116 | INFO | request received | module=unknown_domain | intent=summarize
+2026-03-28 16:44:52,118 | INFO | blueprint generated | instruction_id=0efab738-2c9e-48cc-83cd-c46ca967c619 | type=content_blueprint | target=creator
+2026-03-28 16:45:12,488 | INFO | request received | module=creator | intent=define_prompt
+2026-03-28 16:45:12,490 | INFO | blueprint generated | instruction_id=1907b619-94e0-49bc-ba72-a2cad844238f | type=content_blueprint | target=creator
+2026-03-28 16:45:12,491 | INFO | BHIV forwarding disabled | instruction_id=1907b619-94e0-49bc-ba72-a2cad844238f | set ENABLE_BHIV_FORWARD=true to enable
+2026-03-28 16:46:54,745 | INFO | request received | module=creator | intent=define_prompt
+2026-03-28 16:46:54,747 | INFO | blueprint generated | instruction_id=dea1d509-3d27-4a0f-9edf-25c84584bdd4 | type=content_blueprint | target=creator
+2026-03-28 16:46:54,747 | INFO | BHIV forwarding disabled | instruction_id=dea1d509-3d27-4a0f-9edf-25c84584bdd4 | set ENABLE_BHIV_FORWARD=true to enable
+2026-03-30 09:14:38,273 | INFO | request received | module=creator | intent=design
+2026-03-30 09:14:38,292 | INFO | blueprint generated | instruction_id=934d387c-bf23-45c9-b46e-b96a682a6910 | type=content_blueprint | target=creator
+2026-03-30 09:14:38,293 | INFO | BHIV forwarding disabled | instruction_id=934d387c-bf23-45c9-b46e-b96a682a6910 | set ENABLE_BHIV_FORWARD=true to enable
+2026-03-30 09:16:11,564 | INFO | request received | module=education | intent=information_retrieval
+2026-03-30 09:16:11,566 | INFO | blueprint generated | instruction_id=03aae659-cb88-4e8d-8b28-1a4f742f795a | type=content_blueprint | target=education
+2026-03-30 09:16:11,566 | INFO | BHIV forwarding disabled | instruction_id=03aae659-cb88-4e8d-8b28-1a4f742f795a | set ENABLE_BHIV_FORWARD=true to enable

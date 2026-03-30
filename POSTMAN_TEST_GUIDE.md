@@ -151,7 +151,7 @@ Change `"request_1"` to `"request_2"`, `"request_3"`, etc.
 }
 ```
 **Expected:** HTTP 422 Validation Error
-
+ 
 ## 7. Empty Text Test
 
 **POST** `/core`

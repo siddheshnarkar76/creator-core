@@ -2,6 +2,35 @@
 
 Unified Backend Bridge - A FastAPI orchestration platform for managing multiple AI agents and modules.
 
+## Creator Core Engine
+
+This repository now includes a Creator Core engine that accepts deterministic Prompt Runner instruction JSON and converts it into Blueprint Envelopes for BHIV Core routing.
+
+### Creator Core Endpoint
+
+`POST /creator-core/generate-blueprint`
+
+Example request:
+
+```json
+{
+    "prompt": "Explain Newton's laws of motion with real-life examples for a high school student.",
+    "module": "education",
+    "intent": "explain_concept",
+    "topic": "physics_newtons_laws",
+    "tasks": [
+        "define_first_law",
+        "define_second_law",
+        "define_third_law",
+        "provide_real_life_examples"
+    ],
+    "output_format": "step_by_step_guide",
+    "product_context": "creator_core"
+}
+```
+
+The engine emits a deterministic blueprint envelope, persists an immutable blueprint artifact locally, and writes InsightFlow-compatible telemetry events to local JSONL storage.
+
 ## Overview
 
 Core-Integrator-Sprint provides a central gateway for routing requests to specialized agents (Finance, Education, Creator) and custom modules with built-in memory management.

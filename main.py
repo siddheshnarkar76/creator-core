@@ -1,5 +1,6 @@
 from fastapi import FastAPI, HTTPException
 from typing import List, Dict, Any
+from creator_core_engine import CreatorCoreService, create_creator_core_router
 from core.models import CoreRequest, CoreResponse
 from core.gateway import Gateway
 from db.memory import ContextMemory
@@ -14,6 +15,9 @@ app = FastAPI(
 # Initialize gateway and memory
 gateway = Gateway()
 memory = ContextMemory(DB_PATH)
+creator_core_service = CreatorCoreService()
+
+app.include_router(create_creator_core_router(creator_core_service))
 
 @app.post("/core", response_model=CoreResponse)
 async def core_endpoint(request: CoreRequest) -> CoreResponse:
@@ -63,7 +67,8 @@ async def root():
     return {
         "message": "Unified Backend Bridge API",
         "version": "1.0.0",
-        "docs": "/docs"
+        "docs": "/docs",
+        "creator_core_endpoint": "/creator-core/generate-blueprint",
     }
 
 if __name__ == "__main__":
